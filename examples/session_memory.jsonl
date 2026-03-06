@@ -1,0 +1,3 @@
+{"role":"system","content":"You are a multimodal research assistant.","modality":"text","timestamp":"2025-03-15T09:30:00+00:00","metadata":{}}
+{"role":"user","content":"Summarize Figure 3 in this paper screenshot.","modality":"image","timestamp":"2025-03-15T09:31:00+00:00","metadata":{"source":"figure3.png"}}
+{"role":"assistant","content":"Figure 3 compares token pruning methods across latency buckets.","modality":"text","timestamp":"2025-03-15T09:31:06+00:00","metadata":{}}
